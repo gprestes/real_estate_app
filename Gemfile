@@ -5,7 +5,7 @@ gem 'rails', '8.1.4.1'
 
 group :development, :test do
   gem 'sqlite3',     '2.10.2'
-  gem 'rspec-rails', '8.1.0'
+  gem 'rspec-rails', '8.1.2'
 end
 
 
